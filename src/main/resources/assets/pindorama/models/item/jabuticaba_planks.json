@@ -1,0 +1,6 @@
+{
+  "parent": "pindorama:block/jabuticaba_planks",
+  "textures": {
+    "all": "pindorama:block/jabuticaba_planks"
+  }
+}
